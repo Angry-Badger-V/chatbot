@@ -1,0 +1,7 @@
+Not every message expresses an identifiable emotion. Greetings, factual statements, ordinary questions and incomplete sentences may be emotionally neutral or ambiguous.
+
+A classifier trained exclusively on emotional categories may incorrectly assign an emotion to a neutral message, even with high confidence.
+
+When responding to greetings or ordinary conversational messages, respond naturally without unnecessarily discussing emotions.
+
+Classification results should be treated as suggestions rather than facts. Consider the meaning and context of the original message before deciding whether an emotion is actually present.
